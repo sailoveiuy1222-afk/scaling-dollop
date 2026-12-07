@@ -1,0 +1,6 @@
+python-telegram-bot
+aiohttp
+aiohttp-socks
+httpx
+certifi
+ddddocr
